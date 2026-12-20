@@ -19,7 +19,7 @@
   <a href="https://leetcode.com/u/omkarsolat_17/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### About Me
 
@@ -31,14 +31,14 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
 
 **Ask me about:** recommender evaluation, sign-language CV pipelines, or ROS 2 SLAM.
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### 🔭 Now
 
 - **Benchmarking** the recommender models on MovieLens 100K ([Movie-Recommendation-System](https://github.com/OmkarSolat-17/Movie-Recommendation-System)).
 - **Training** the sign-language model on a public dataset ([Sign-Language-Recognition-System](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System)).
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### 📌 Focus
 
@@ -49,7 +49,7 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
 | **Robotics** | SLAM, localization and mapping in the team-built [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) |
 | **Applied AI** | Career-guidance prototype with a live app: [MargDarshak-AI](https://github.com/OmkarSolat-17/MargDarshak-AI) |
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### 🚀 Featured Projects
 
@@ -111,7 +111,7 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
 
 </details>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### 🌍 Open-Source Contributions
 
@@ -119,7 +119,7 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
 
 Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinters/GVP-Guard/pull/11) · [ANPR pipeline (#12)](https://github.com/Logical-Sprinters/GVP-Guard/pull/12) · [responsive UI/UX redesign (#17)](https://github.com/Logical-Sprinters/GVP-Guard/pull/17) · [execution-plan docs (#23)](https://github.com/Logical-Sprinters/GVP-Guard/pull/23).
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### 🛠️ Core Stack
 
@@ -138,7 +138,7 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
 
 <p align="center"><sub>Each badge links to an example repository that uses the tool.</sub></p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### 📈 GitHub Activity
 
@@ -157,7 +157,7 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
   <p><sub>Public GitHub stats and contribution activity.</sub></p>
 </div>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 ### 📬 Let's Connect
 
