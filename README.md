@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2500&pause=800&color=0A66C2&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Omkar+Solat+%F0%9F%91%8B" alt="Hi, I'm Omkar Solat">
+  <img src="assets/name.svg" width="100%" alt="Omkar Solat">
 </p>
 
 <p align="center">
