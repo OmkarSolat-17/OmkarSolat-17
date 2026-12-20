@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Omkar Solat 👋</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2500&pause=800&color=0A66C2&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Omkar+Solat+%F0%9F%91%8B" alt="Hi, I'm Omkar Solat">
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI%2FML)+student;Recommendation+systems+%7C+Computer+vision;Building+and+evaluating+ML+projects;Open+Source+Contributor+%7C+21+Merged+PRs" alt="Typing SVG">
