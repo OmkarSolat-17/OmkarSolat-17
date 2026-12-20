@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/name-v2.svg" width="100%" alt="Omkar Solat">
+  <img src="assets/name.svg" width="100%" alt="Omkar Solat">
 </p>
 
 <p align="center">
