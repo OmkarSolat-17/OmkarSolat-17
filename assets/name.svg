@@ -4,14 +4,11 @@
       <stop offset="0" stop-color="#58a6ff"><animate attributeName="stop-color" values="#58a6ff;#a371f7;#3fb950;#58a6ff" dur="6s" repeatCount="indefinite"/></stop>
       <stop offset="1" stop-color="#a371f7"><animate attributeName="stop-color" values="#a371f7;#3fb950;#58a6ff;#a371f7" dur="6s" repeatCount="indefinite"/></stop>
     </linearGradient>
-    <style>
-      .name { font-family: 'Fira Code', 'Consolas', monospace; font-size: 64px; font-weight: 700; fill: url(#g); text-anchor: middle; }
-      .ch   { opacity: 0; animation: rise 0.5s ease-out forwards; }
-      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-      @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
-    </style>
+    <clipPath id="reveal">
+      <rect x="0" y="0" width="0" height="150">
+        <animate attributeName="width" from="0" to="900" dur="1.6s" begin="0.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
   </defs>
-  <text class="name" x="450" y="95">
-    <tspan class="ch" style="animation-delay:0.1s">O</tspan><tspan class="ch" style="animation-delay:0.2s">m</tspan><tspan class="ch" style="animation-delay:0.3s">k</tspan><tspan class="ch" style="animation-delay:0.4s">a</tspan><tspan class="ch" style="animation-delay:0.5s">r</tspan><tspan class="ch" style="animation-delay:0.6s"> </tspan><tspan class="ch" style="animation-delay:0.7s">S</tspan><tspan class="ch" style="animation-delay:0.8s">o</tspan><tspan class="ch" style="animation-delay:0.9s">l</tspan><tspan class="ch" style="animation-delay:1.0s">a</tspan><tspan class="ch" style="animation-delay:1.1s">t</tspan><tspan class="ch" style="animation-delay:1.2s"> 👋</tspan>
-  </text>
+  <text x="450" y="95" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="64" font-weight="700" fill="url(#g)" clip-path="url(#reveal)">Omkar Solat 👋</text>
 </svg>
