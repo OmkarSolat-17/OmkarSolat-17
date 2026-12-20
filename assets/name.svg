@@ -6,9 +6,24 @@
     </linearGradient>
     <clipPath id="reveal">
       <rect x="0" y="0" width="0" height="150">
-        <animate attributeName="width" from="0" to="900" dur="1.6s" begin="0.2s" fill="freeze"/>
+        <animate attributeName="width" from="0" to="700" dur="1.6s" begin="0.2s" fill="freeze"/>
       </rect>
     </clipPath>
+    <style>
+      .name { font-family: 'Fira Code', 'Consolas', monospace; font-size: 64px; font-weight: 700; fill: url(#g); }
+      .wave { transform-box: fill-box; transform-origin: 50% 90%; animation: wave 2.4s ease-in-out 2s infinite; }
+      @keyframes wave {
+        0%, 100% { transform: rotate(0deg); }
+        10%      { transform: rotate(16deg); }
+        20%      { transform: rotate(-8deg); }
+        30%      { transform: rotate(16deg); }
+        40%      { transform: rotate(-4deg); }
+        50%      { transform: rotate(0deg); }
+      }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
   </defs>
-  <text x="450" y="95" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="64" font-weight="700" fill="url(#g)" clip-path="url(#reveal)">Omkar Solat 👋</text>
+  <!-- Name and hand sit as one centered group: name ends just before the hand -->
+  <text class="name" x="202" y="95" clip-path="url(#reveal)">Omkar Solat</text>
+  <text class="wave" x="636" y="92" font-size="56">👋</text>
 </svg>
