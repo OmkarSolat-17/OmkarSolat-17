@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI%2FML)+student;Recommendation+systems+%7C+Computer+vision;Building+and+evaluating+ML+projects;Open+Source+Contributor+%7C+21+Merged+PRs" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI%2FML)+student;Recommendation+systems+%7C+Computer+vision;Building+and+evaluating+ML+projects;Open+Source+Contributor+%7C+21+Merged+PRs" alt="Typing SVG">
 </p>
 
 <h3 align="center">AI/ML Engineering Student · Machine Learning · Computer Vision · Robotics</h3>
@@ -168,6 +168,6 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
 <p align="center"><i>Building and evaluating ML projects in public.</i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=80&section=footer" alt="Footer Wave">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=80&section=footer" alt="Footer Wave">
 </p>
 
