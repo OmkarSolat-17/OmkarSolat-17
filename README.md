@@ -150,9 +150,6 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
       <img alt="Contribution Snake" src="https://raw.githubusercontent.com/OmkarSolat-17/OmkarSolat-17/output/github-contribution-grid-snake-dark.svg">
     </picture>
   </p>
-  <p>
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=OmkarSolat-17&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph">
-  </p>
   <p><sub>Public GitHub stats and contribution activity.</sub></p>
 </div>
 
@@ -165,8 +162,6 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
   <a href="mailto:omkarsolat2007@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://omkarsolat-17.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
 </p>
-
-<p align="center"><a href="https://omkarsolat-17.github.io/portfolio/#projects">Browse all projects on my portfolio →</a></p>
 
 <p align="center"><i>Building and evaluating ML projects in public.</i></p>
 
