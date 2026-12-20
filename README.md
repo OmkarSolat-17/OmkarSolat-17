@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/name.svg" width="100%" alt="Omkar Solat">
+  <img src="assets/name-v2.svg" width="100%" alt="Omkar Solat">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI%2FML)+student;Recommendation+systems+%7C+Computer+vision;Building+and+evaluating+ML+projects;Open+Source+Contributor+%7C+21+Merged+PRs" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=AI%2FML+student+%C2%B7+B.Tech+CSE;Evaluating+ML+models%2C+not+just+training+them;Computer+vision+%C2%B7+Recommender+systems+%C2%B7+SLAM;21+merged+PRs+in+open+source" alt="Typing SVG">
 </p>
 
-<h3 align="center">AI/ML Engineering Student · Machine Learning · Computer Vision · Robotics</h3>
+<h3 align="center">Building ML systems you can measure, run and trust.</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omkar-solat-os17"><img src="https://img.shields.io/badge/LinkedIn-Omkar%20Solat-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -19,11 +19,11 @@
 
 ### About Me
 
-I'm a **B.Tech CSE (AI/ML) student** building skills in model evaluation, computer vision, and application engineering. I share assumptions, limitations, and run steps alongside the model choices.
+I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation, computer vision and robotics software. For each one, I try to show the assumptions, limitations and run steps, not just the model.
 
 - 🎬 **Recommendation systems:** a Python project comparing six recommenders with rating and ranking metrics.
-- 🤟 **Computer vision:** train a single-sign image classifier using the repository's dataset guide, then run webcam, video, or image inference.
-- 🤖 **Robotics:** I contributed to SLAM, localization, and mapping in the [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) team project.
+- 🤟 **Computer vision:** a sign-image classifier with webcam, video and image inference.
+- 🤖 **Robotics:** I contributed to SLAM, localization and mapping in the [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) team project.
 
 **Ask me about:** recommender evaluation, sign-language CV pipelines, or ROS 2 SLAM.
 
@@ -31,9 +31,8 @@ I'm a **B.Tech CSE (AI/ML) student** building skills in model evaluation, comput
 
 ### 🔭 Now
 
-- **Recommender evaluation:** six models with rating and ranking metrics in [Movie-Recommendation-System](https://github.com/OmkarSolat-17/Movie-Recommendation-System).
-- **Sign-language CV:** TensorFlow/Keras classifier with webcam, video, and image inference in [Sign-Language-Recognition-System](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System).
-- **Robotics:** SLAM, localization, and mapping contribution to the team-built [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV).
+- **Benchmarking** the recommender models on MovieLens 100K ([Movie-Recommendation-System](https://github.com/OmkarSolat-17/Movie-Recommendation-System)).
+- **Training** the sign-language model on a public dataset ([Sign-Language-Recognition-System](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System)).
 
 ---
 
@@ -43,8 +42,8 @@ I'm a **B.Tech CSE (AI/ML) student** building skills in model evaluation, comput
 | :--- | :--- |
 | **ML evaluation** | Leakage-aware recommendation evaluation in [Movie-Recommendation-System](https://github.com/OmkarSolat-17/Movie-Recommendation-System) |
 | **Computer vision** | Training and inference workflow in [Sign-Language-Recognition-System](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System) |
-| **Robotics** | SLAM, localization, and mapping contribution in the team-built [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) |
-| **Applied AI** | Career-guidance prototype with a public demo: [MargDarshak-AI](https://github.com/OmkarSolat-17/MargDarshak-AI) |
+| **Robotics** | SLAM, localization and mapping in the team-built [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) |
+| **Applied AI** | Career-guidance prototype with a live app: [MargDarshak-AI](https://github.com/OmkarSolat-17/MargDarshak-AI) |
 
 ---
 
@@ -54,44 +53,43 @@ I'm a **B.Tech CSE (AI/ML) student** building skills in model evaluation, comput
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/OmkarSolat-17/Movie-Recommendation-System">🎬 Movie Recommendation System</a></h3>
-      <p>CPU-only CLI for comparing six recommendation models under the same evaluation protocol.</p>
+      <p>A CPU-only CLI comparing six recommendation models under one evaluation protocol.</p>
       <ul>
-        <li>Rating metrics: RMSE and MAE; ranking metrics: Precision@K, Recall@K, and NDCG@K.</li>
-        <li>Temporal/random splits and tests for leakage-sensitive behavior.</li>
-        <li>Includes a deterministic synthetic-data CPU smoke demo.</li>
-        <li>GitHub Actions CI runs linting, formatting, tests, and a CLI smoke check.</li>
+        <li>Rating metrics: RMSE and MAE. Ranking metrics: Precision@K, Recall@K and NDCG@K.</li>
+        <li>Temporal and random splits, with tests for leakage-sensitive behavior.</li>
+        <li>GitHub Actions CI runs linting, formatting, tests and a CLI smoke check.</li>
+        <li>MovieLens 100K benchmark in progress.</li>
       </ul>
       <p><code>Python</code> <code>scikit-learn</code> <code>NumPy</code> <code>pandas</code> <code>pytest</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/OmkarSolat-17/Sign-Language-Recognition-System">🤟 Sign-Language Recognition</a></h3>
-      <p>A TensorFlow/Keras single-sign image classifier with MediaPipe hand detection and confidence-aware inference.</p>
+      <h3><a href="https://github.com/OmkarSolat-17/Trishul-UGV">🤖 Trishul UGV: SLAM &amp; Localization</a></h3>
+      <p><b>Team project.</b> I contributed to SLAM, localization and mapping in a ROS 2/Gazebo ground-vehicle simulation.</p>
       <ul>
-        <li>Webcam, video-file, and single-image input paths.</li>
-        <li>CI runs tests, lint, compile checks, and CLI smoke checks on Python 3.10–3.12.</li>
-        <li>The training guide covers dataset preparation and model setup.</li>
+        <li>The project uses ROS 2 Jazzy, Gazebo Harmonic, Nav2 and YOLO-based perception.</li>
+        <li>Runs locally with the documented simulation setup.</li>
       </ul>
-      <p><code>Python</code> <code>TensorFlow/Keras</code> <code>MediaPipe</code> <code>OpenCV</code></p>
+      <p><code>ROS 2</code> <code>Gazebo</code> <code>Nav2</code> <code>SLAM</code> <code>YOLO</code> <code>OpenCV</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/OmkarSolat-17/Trishul-UGV">🤖 Trishul UGV</a></h3>
-      <p><b>Team project:</b> I contributed to SLAM, localization, and mapping in a ROS 2/Gazebo UGV simulation.</p>
-      <ul>
-        <li>The project uses ROS 2 Jazzy, Gazebo Harmonic, Nav2, and YOLO-based perception.</li>
-        <li>Launch the simulation using the documented ROS 2/Gazebo setup.</li>
-      </ul>
-      <p><code>ROS 2</code> <code>Gazebo</code> <code>Nav2</code> <code>YOLO</code> <code>OpenCV</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Logical-Sprinters/GVP-Guard">🤝 GVP-Guard — open-source contributions</a></h3>
+      <h3><a href="https://github.com/Logical-Sprinters/GVP-Guard">🤝 GVP-Guard: open-source contributions</a></h3>
       <p>Contributed to a team-built verification platform through <b>21 merged pull requests</b>.</p>
       <ul>
-        <li>Examples: vehicle tracking, ANPR, responsive UI/UX, and execution-plan documentation.</li>
+        <li>Examples: vehicle tracking, ANPR, responsive UI/UX and execution-plan documentation.</li>
         <li><a href="https://github.com/Logical-Sprinters/GVP-Guard/pulls?q=is%3Apr%20is%3Amerged%20author%3AOmkarSolat-17">Browse the merged PRs</a> for individual scope and review history.</li>
       </ul>
       <p><code>Open source</code> <code>Computer vision</code> <code>Web UI</code> <code>Documentation</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OmkarSolat-17/MargDarshak-AI">🧭 MargDarshak AI</a></h3>
+      <p>Career-guidance prototype for engineering students: recommendations, skill-gap analysis, adaptive assessments and learning roadmaps.</p>
+      <ul>
+        <li><a href="https://marg-darshak-ai.vercel.app/">Open the live app</a>.</li>
+        <li>Includes screenshots, architecture notes and stated limitations.</li>
+      </ul>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Gemini API (optional)</code></p>
     </td>
   </tr>
 </table>
@@ -101,11 +99,11 @@ I'm a **B.Tech CSE (AI/ML) student** building skills in model evaluation, comput
 
 | Project | Description / role | Tech |
 | :--- | :--- | :--- |
-| [VaaNi — Voice Learning Assistant](https://github.com/OmkarSolat-17/vaani-voice-learning-assistant) · [live app](https://vaani-voice-learning-assistant.vercel.app/) | **Team project.** Voice-first learning assistant focused on accessible learning, with screen-reader compatibility and offline-learning support. | React, AI, voice interaction, accessibility |
-| [BrandGuard](https://github.com/OmkarSolat-17/BrandGuard) | **Team project — Database Designer.** Brand-governance workflow for marketing content, policy evidence, and versioned human approvals. | FastAPI, PostgreSQL, Flutter/Dart |
-| [MargDarshak-AI](https://github.com/OmkarSolat-17/MargDarshak-AI) · [live app](https://marg-darshak-ai.vercel.app/) | Career-guidance hackathon prototype with recommendations, skill-gap analysis, adaptive assessments, and learning roadmaps. | Next.js, TypeScript |
-| [Typing-Racing-Game](https://github.com/OmkarSolat-17/Typing-Racing-Game) | Browser typing-racer with automated tests and CI. | React, TypeScript, Vitest |
-| **CodeAlpha AI internship tasks:** [object detection](https://github.com/OmkarSolat-17/CodeAlpha_Object-Detection-and-Tracking), [FAQ chatbot](https://github.com/OmkarSolat-17/CodeAlpha_FAQs-Chatbot), [music generation](https://github.com/OmkarSolat-17/CodeAlpha_Music-Generation-with-AI), and [translation](https://github.com/OmkarSolat-17/CodeAlpha_Language-Translation-Tool). | Four task projects spanning detection/tracking, FAQ matching, MusicGen, and MyMemory translation. | Python, Flask, OpenCV, PyTorch/Transformers |
+| [Sign-Language Recognition](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System) | TensorFlow/Keras single-sign classifier with MediaPipe hand detection. CI on Python 3.10–3.12. Training and results in progress. | Python, TensorFlow, MediaPipe, OpenCV |
+| [VaaNi: Voice Learning Assistant](https://github.com/OmkarSolat-17/vaani-voice-learning-assistant) · [live app](https://vaani-voice-learning-assistant.vercel.app/) | **Team project.** Voice-first maths tutor for visually impaired students. | Web app, voice interaction, accessibility |
+| [BrandGuard](https://github.com/OmkarSolat-17/BrandGuard) | **Team project: Database Designer.** Brand-governance workflow for marketing content, policy evidence and versioned human approvals. | FastAPI, PostgreSQL, Flutter/Dart |
+| [Typing-Racing-Game](https://github.com/OmkarSolat-17/Typing-Racing-Game) | Browser typing racer with automated tests and CI. | React, TypeScript, Vitest |
+| **CodeAlpha AI internship tasks:** [object detection](https://github.com/OmkarSolat-17/CodeAlpha_Object-Detection-and-Tracking), [FAQ chatbot](https://github.com/OmkarSolat-17/CodeAlpha_FAQs-Chatbot), [music generation](https://github.com/OmkarSolat-17/CodeAlpha_Music-Generation-with-AI) and [translation](https://github.com/OmkarSolat-17/CodeAlpha_Language-Translation-Tool). | Four task projects: detection and tracking, FAQ matching, MusicGen, and MyMemory translation. | Python, Flask, OpenCV, PyTorch/Transformers |
 
 </details>
 
@@ -113,7 +111,7 @@ I'm a **B.Tech CSE (AI/ML) student** building skills in model evaluation, comput
 
 ### 🌍 Open-Source Contributions
 
-**[GVP-Guard](https://github.com/Logical-Sprinters/GVP-Guard)** — **21 merged pull requests** verified by GitHub search as of 18 Dec 2026.
+**[GVP-Guard](https://github.com/Logical-Sprinters/GVP-Guard):** 21 merged pull requests.
 
 Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinters/GVP-Guard/pull/11) · [ANPR pipeline (#12)](https://github.com/Logical-Sprinters/GVP-Guard/pull/12) · [responsive UI/UX redesign (#17)](https://github.com/Logical-Sprinters/GVP-Guard/pull/17) · [execution-plan docs (#23)](https://github.com/Logical-Sprinters/GVP-Guard/pull/23).
 
@@ -134,7 +132,7 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
   <a href="https://github.com/OmkarSolat-17/Movie-Recommendation-System"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
 </p>
 
-<p align="center"><sub>Each badge links to an example repository using that tool.</sub></p>
+<p align="center"><sub>Each badge links to an example repository that uses the tool.</sub></p>
 
 ---
 
@@ -165,9 +163,8 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
   <a href="https://omkarsolat-17.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
 </p>
 
-<p align="center"><i>Building and evaluating ML projects in public.</i></p>
+<p align="center"><i>Built to be measured, run and improved. Open to internships and to collaborators in ML, vision and robotics.</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=80&section=footer" alt="Footer Wave">
 </p>
-
