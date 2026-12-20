@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI%2FML)+student;Recommendation+systems+%7C+Computer+vision;Building+and+evaluating+ML+projects;Open+Source+Contributor+%7C+21+Merged+PRs" alt="Typing SVG">
 </p>
 
-<h3 align="center">AI/ML student · Recommender systems · Computer vision</h3>
+<h3 align="center">AI/ML Engineering Student · Machine Learning · Computer Vision · Robotics</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omkar-solat-os17"><img src="https://img.shields.io/badge/LinkedIn-Omkar%20Solat-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -99,7 +99,7 @@ I'm a **B.Tech CSE (AI/ML) student** building skills in model evaluation, comput
 
 | Project | Description / role | Tech |
 | :--- | :--- | :--- |
-| [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) | **Team project.** I contributed to SLAM, localization, and mapping; see featured card above. | ROS 2, Gazebo, Nav2, OpenCV |
+| [VaaNi — Voice Learning Assistant](https://github.com/OmkarSolat-17/vaani-voice-learning-assistant) · [live app](https://vaani-voice-learning-assistant.vercel.app/) | **Team project.** Voice-first learning assistant focused on accessible learning, with screen-reader compatibility and offline-learning support. | React, AI, voice interaction, accessibility |
 | [BrandGuard](https://github.com/OmkarSolat-17/BrandGuard) | **Team project — Database Designer.** Brand-governance workflow for marketing content, policy evidence, and versioned human approvals. | FastAPI, PostgreSQL, Flutter/Dart |
 | [MargDarshak-AI](https://github.com/OmkarSolat-17/MargDarshak-AI) · [live app](https://marg-darshak-ai.vercel.app/) | Career-guidance hackathon prototype with recommendations, skill-gap analysis, adaptive assessments, and learning roadmaps. | Next.js, TypeScript |
 | [Typing-Racing-Game](https://github.com/OmkarSolat-17/Typing-Racing-Game) | Browser typing-racer with automated tests and CI. | React, TypeScript, Vitest |
@@ -149,6 +149,9 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmkarSolat-17/OmkarSolat-17/output/github-contribution-grid-snake.svg">
       <img alt="Contribution Snake" src="https://raw.githubusercontent.com/OmkarSolat-17/OmkarSolat-17/output/github-contribution-grid-snake-dark.svg">
     </picture>
+  </p>
+  <p>
+    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=OmkarSolat-17&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub Activity Graph">
   </p>
   <p><sub>Public GitHub stats and contribution activity.</sub></p>
 </div>
