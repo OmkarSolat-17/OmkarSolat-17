@@ -167,8 +167,12 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
   <a href="https://omkarsolat-17.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
 </p>
 
-<p align="center"><i>Built to be measured, run and improved. Open to internships and to collaborators in ML, vision and robotics.</i></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=80&section=footer" alt="Footer Wave">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+    <img src="assets/footer-dark.svg" width="100%" alt="Built to be measured, run and improved. Open to internships and collaborators in ML, vision and robotics.">
+  </picture>
 </p>
