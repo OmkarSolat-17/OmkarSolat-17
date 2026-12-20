@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/name.svg" width="100%" alt="Omkar Solat">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/name-light.svg">
+    <img src="assets/name.svg" width="100%" alt="Hi, I'm Omkar Solat">
+  </picture>
 </p>
 
 <p align="center">
