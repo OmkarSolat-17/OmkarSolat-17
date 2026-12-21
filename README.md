@@ -73,10 +73,9 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
         <li>A depth camera is converted into a 360-beam laser scan (0.2–15 m, 60° FOV) and fed into SLAM Toolbox online async mapping, with wheel odometry.</li>
         <li>Clear frame ownership: SLAM Toolbox alone publishes <code>map → odom</code>, Gazebo's DiffDrive publishes <code>odom → base_link</code>, and robot_state_publisher publishes the camera frame.</li>
         <li>Experimental visual odometry (ORB features with IMU fusion), run in isolation so it can't conflict with the TF tree.</li>
-        <li>Launches on ROS 2 Jazzy and Gazebo Harmonic under WSL 2, with a single-command demo runner and profiles for a flat test world and a city world.</li>
       </ul>
       <p><code>ROS 2</code> <code>Gazebo</code> <code>SLAM Toolbox</code> <code>Nav2</code> <code>OpenCV</code> <code>ORB</code></p>
-  </td>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
