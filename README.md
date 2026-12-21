@@ -36,7 +36,7 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
 ### 🔭 Now
 
 - **Training** the sign-language model on a public dataset ([Sign-Language-Recognition-System](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System)).
-- - **Preparing** VaaNi, a voice-first maths and science tutor for visually impaired students, for a school pilot: real screen-reader testing (NVDA, TalkBack) and teacher review of all 21 lessons ([VaaNi](https://github.com/OmkarSolat-17/vaani-voice-learning-assistant)).
+- **Preparing** VaaNi, a voice-first maths and science tutor for visually impaired students, for a school pilot: real screen-reader testing (NVDA, TalkBack) and teacher review of all 21 lessons ([VaaNi](https://github.com/OmkarSolat-17/vaani-voice-learning-assistant)).
 
 <p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
