@@ -25,7 +25,7 @@
 
 I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation, computer vision and robotics software. For each one, I try to show the assumptions, limitations and run steps, not just the model.
 
-- 🎬 **Recommendation systems:** a Python project comparing six recommenders with rating and ranking metrics.
+- 🎬 **Recommendation systems:** an evaluation study of seven recommenders on MovieLens 100K, with leakage-aware splits and a frozen, single-shot test.
 - 🤟 **Computer vision:** a sign-image classifier with webcam, video and image inference.
 - 🤖 **Robotics:** I contributed to SLAM, localization and mapping in the [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) team project.
 
@@ -35,8 +35,8 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
 
 ### 🔭 Now
 
-- **Benchmarking** the recommender models on MovieLens 100K ([Movie-Recommendation-System](https://github.com/OmkarSolat-17/Movie-Recommendation-System)).
 - **Training** the sign-language model on a public dataset ([Sign-Language-Recognition-System](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System)).
+- - **Preparing** VaaNi, a voice-first maths and science tutor for visually impaired students, for a school pilot: real screen-reader testing (NVDA, TalkBack) and teacher review of all 21 lessons ([VaaNi](https://github.com/OmkarSolat-17/vaani-voice-learning-assistant)).
 
 <p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
@@ -44,7 +44,7 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
 
 | Area | Evidence in my public repositories |
 | :--- | :--- |
-| **ML evaluation** | Leakage-aware recommendation evaluation in [Movie-Recommendation-System](https://github.com/OmkarSolat-17/Movie-Recommendation-System) |
+| **ML evaluation** | Offline study of seven recommenders on MovieLens 100K in [Movie-Recommendation-System](https://github.com/OmkarSolat-17/Movie-Recommendation-System). A popularity baseline beat the personalized models, and the repo reports that plainly. |
 | **Computer vision** | Training and inference workflow in [Sign-Language-Recognition-System](https://github.com/OmkarSolat-17/Sign-Language-Recognition-System) |
 | **Robotics** | SLAM, localization and mapping in the team-built [Trishul-UGV](https://github.com/OmkarSolat-17/Trishul-UGV) |
 | **Applied AI** | Career-guidance prototype with a live app: [MargDarshak-AI](https://github.com/OmkarSolat-17/MargDarshak-AI) |
@@ -57,12 +57,12 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/OmkarSolat-17/Movie-Recommendation-System">🎬 Movie Recommendation System</a></h3>
-      <p>A CPU-only CLI comparing six recommendation models under one evaluation protocol.</p>
+      <p>An evaluation-first study of seven recommenders on MovieLens 100K.</p>
       <ul>
-        <li>Rating metrics: RMSE and MAE. Ranking metrics: Precision@K, Recall@K and NDCG@K.</li>
-        <li>Temporal and random splits, with tests for leakage-sensitive behavior.</li>
-        <li>GitHub Actions CI runs linting, formatting, tests and a CLI smoke check.</li>
-        <li>MovieLens 100K benchmark in progress.</li>
+        <li><b>Key finding:</b> a popularity baseline (validation NDCG@10 0.073) beat every personalized model. Explicit MF was closest at 0.071.</li>
+        <li>Leakage-aware per-user temporal splits, full-catalog candidates, a 72-fit tuning grid, and one frozen test evaluation.</li>
+        <li>Documented limitations: single-epoch Explicit MF, weak SVD and Hybrid, offline metrics only.</li>
+        <li>GitHub Actions CI on Python 3.11 and 3.12 with lint, format and tests.</li>
       </ul>
       <p><code>Python</code> <code>scikit-learn</code> <code>NumPy</code> <code>pandas</code> <code>pytest</code></p>
     </td>
@@ -171,7 +171,7 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
     <img src="assets/footer-dark.svg" width="100%" alt="Built to be measured, run and improved. Open to internships and collaborators in ML, vision and robotics.">
   </picture>
