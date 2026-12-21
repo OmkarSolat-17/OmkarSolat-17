@@ -68,13 +68,15 @@ I'm a **B.Tech CSE (AI/ML) student**. I build projects to learn model evaluation
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/OmkarSolat-17/Trishul-UGV">🤖 Trishul UGV: SLAM &amp; Localization</a></h3>
-      <p><b>Team project.</b> I contributed to SLAM, localization and mapping in a ROS 2/Gazebo ground-vehicle simulation.</p>
+      <p><b>Team project (5 members).</b> I own the localization and mapping package for a 4WD skid-steer robot in a Gazebo city: range-sensor SLAM, no GPS.</p>
       <ul>
-        <li>The project uses ROS 2 Jazzy, Gazebo Harmonic, Nav2 and YOLO-based perception.</li>
-        <li>Runs locally with the documented simulation setup.</li>
+        <li>A depth camera is converted into a 360-beam laser scan (0.2–15 m, 60° FOV) and fed into SLAM Toolbox online async mapping, with wheel odometry.</li>
+        <li>Clear frame ownership: SLAM Toolbox alone publishes <code>map → odom</code>, Gazebo's DiffDrive publishes <code>odom → base_link</code>, and robot_state_publisher publishes the camera frame.</li>
+        <li>Experimental visual odometry (ORB features with IMU fusion), run in isolation so it can't conflict with the TF tree.</li>
+        <li>Launches on ROS 2 Jazzy and Gazebo Harmonic under WSL 2, with a single-command demo runner and profiles for a flat test world and a city world.</li>
       </ul>
-      <p><code>ROS 2</code> <code>Gazebo</code> <code>Nav2</code> <code>SLAM</code> <code>YOLO</code> <code>OpenCV</code></p>
-    </td>
+      <p><code>ROS 2</code> <code>Gazebo</code> <code>SLAM Toolbox</code> <code>Nav2</code> <code>OpenCV</code> <code>ORB</code></p>
+  </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
