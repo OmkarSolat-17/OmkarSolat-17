@@ -172,8 +172,8 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer-dark.svg" width="100%" alt="Built to be measured, run and improved. Open to internships and collaborators in ML, vision and robotics.">
+    <img src="assets/footer.svg" width="100%" alt="Built to be measured, run and improved. Open to internships and collaborators in ML, vision and robotics.">
   </picture>
 </p>
