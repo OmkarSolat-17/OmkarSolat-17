@@ -19,8 +19,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: "username=OmkarSolat-17&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&count_private=false"
-          path: assets/stats-dark.svg
+          options: "username=OmkarSolat-17&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&count_private=false&title_color=a5b4fc&text_color=c9d1d9&icon_color=818cf8&bg_color=0d1117&ring_color=6366F1&border_color=0d1117"
+          path: assets/stats-dark-indigo.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
@@ -28,23 +28,34 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: "username=OmkarSolat-17&show_icons=true&theme=default&hide_border=true&hide_title=true&count_private=false"
-          path: assets/stats-light.svg
+          options: "username=OmkarSolat-17&show_icons=true&theme=default&hide_border=true&hide_title=true&count_private=false&title_color=4f46e5&text_color=24292f&icon_color=6366F1&bg_color=f6f8fa&ring_color=6366F1&border_color=f6f8fa"
+          path: assets/stats-light-indigo.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate GitHub streak card
+      - name: Generate dark GitHub streak card
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
         with:
-          options: "user=OmkarSolat-17&theme=tokyonight&hide_border=true&border_radius=10"
-          path: assets/streak.svg
+          options: "user=OmkarSolat-17&theme=tokyonight&hide_border=true&border_radius=10&background=0d1117&stroke=6366F1&ring=818cf8&fire=818cf8&currStreakLabel=a5b4fc&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e"
+          path: assets/streak-dark-indigo.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate light GitHub streak card
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: "user=OmkarSolat-17&theme=default&hide_border=true&border_radius=10&background=f6f8fa&stroke=6366F1&ring=6366F1&fire=6366F1&currStreakLabel=4f46e5&sideNums=24292f&sideLabels=24292f&dates=24292f"
+          path: assets/streak-light-indigo.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit changed stats cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- assets/stats-dark.svg assets/stats-light.svg assets/streak.svg
+          git add -- \
+            assets/stats-dark-indigo.svg \
+            assets/stats-light-indigo.svg \
+            assets/streak-dark-indigo.svg \
+            assets/streak-light-indigo.svg
           if git diff --cached --quiet; then
             echo "No stats-card changes to commit."
             exit 0
