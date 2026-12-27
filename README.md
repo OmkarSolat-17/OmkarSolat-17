@@ -144,28 +144,18 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
 ### 📈 GitHub Activity
 
 <div align="center">
-  <table align="center" border="0" cellspacing="0" cellpadding="0">
-    <tr>
-      <td align="center" valign="middle">
-        <a href="https://github.com/OmkarSolat-17">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark-indigo-border.svg">
-            <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light-indigo-border.svg">
-            <img height="165" src="./assets/stats-light-indigo-border.svg" alt="Public GitHub statistics">
-          </picture>
-        </a>
-      </td>
-      <td align="center" valign="middle">
-        <a href="https://github.com/OmkarSolat-17">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark-indigo-border.svg">
-            <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light-indigo-border.svg">
-            <img height="165" src="./assets/streak-light-indigo-border.svg" alt="GitHub contribution streak">
-          </picture>
-        </a>
-      </td>
-    </tr>
-  </table>
+  <p align="center">
+    <a href="https://github.com/OmkarSolat-17"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark-indigo-border.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light-indigo-border.svg">
+      <img height="165" src="./assets/stats-light-indigo-border.svg" alt="Public GitHub statistics">
+    </picture></a>&nbsp;&nbsp;
+    <a href="https://github.com/OmkarSolat-17"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark-indigo-border.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light-indigo-border.svg">
+      <img height="165" src="./assets/streak-light-indigo-border.svg" alt="GitHub contribution streak">
+    </picture></a>
+  </p>
   <p>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmkarSolat-17/OmkarSolat-17/output/github-contribution-grid-snake-dark.svg">
