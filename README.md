@@ -147,12 +147,18 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
   <p>
     <a href="https://github.com/OmkarSolat-17">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-        <img height="165" src="./assets/stats-light.svg" alt="Public GitHub statistics">
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark-indigo.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light-indigo.svg">
+        <img height="165" src="./assets/stats-light-indigo.svg" alt="Public GitHub statistics">
       </picture>
     </a>
-    <a href="https://github.com/OmkarSolat-17"><img height="165" src="./assets/streak.svg" alt="GitHub contribution streak"></a>
+    <a href="https://github.com/OmkarSolat-17">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark-indigo.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light-indigo.svg">
+        <img height="165" src="./assets/streak-light-indigo.svg" alt="GitHub contribution streak">
+      </picture>
+    </a>
   </p>
   <p>
     <picture>
