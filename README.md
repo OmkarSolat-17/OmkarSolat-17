@@ -146,14 +146,14 @@ Examples: [ByteTrack vehicle tracking (#11)](https://github.com/Logical-Sprinter
 <div align="center">
   <p align="center">
     <a href="https://github.com/OmkarSolat-17"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark-indigo-border.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light-indigo-border.svg">
-      <img height="165" src="./assets/stats-light-indigo-border.svg" alt="Public GitHub statistics">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark-indigo-compact.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light-indigo-compact.svg">
+      <img height="165" src="./assets/stats-light-indigo-compact.svg" alt="Public GitHub statistics">
     </picture></a>&nbsp;&nbsp;
     <a href="https://github.com/OmkarSolat-17"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark-indigo-border.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light-indigo-border.svg">
-      <img height="165" src="./assets/streak-light-indigo-border.svg" alt="GitHub contribution streak">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark-indigo-compact.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light-indigo-compact.svg">
+      <img height="165" src="./assets/streak-light-indigo-compact.svg" alt="GitHub contribution streak">
     </picture></a>
   </p>
   <p>
