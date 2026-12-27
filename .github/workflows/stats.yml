@@ -36,14 +36,14 @@ jobs:
       - name: Generate dark GitHub streak card
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
         with:
-          options: "user=OmkarSolat-17&theme=tokyonight&hide_border=true&border_radius=10&background=0d1117&stroke=6366F1&ring=818cf8&fire=818cf8&currStreakLabel=a5b4fc&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e"
+          options: "user=OmkarSolat-17&theme=tokyonight&hide_border=false&border_radius=10&background=0d1117&border=6366F1&stroke=6366F1&ring=818cf8&fire=818cf8&currStreakLabel=a5b4fc&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e"
           path: assets/streak-dark-indigo-border.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate light GitHub streak card
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
         with:
-          options: "user=OmkarSolat-17&theme=default&hide_border=true&border_radius=10&background=f6f8fa&stroke=6366F1&ring=6366F1&fire=6366F1&currStreakLabel=4f46e5&sideNums=24292f&sideLabels=24292f&dates=24292f"
+          options: "user=OmkarSolat-17&theme=default&hide_border=false&border_radius=10&background=f6f8fa&border=4f46e5&stroke=6366F1&ring=6366F1&fire=6366F1&currStreakLabel=4f46e5&sideNums=24292f&sideLabels=24292f&dates=24292f"
           path: assets/streak-light-indigo-border.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
