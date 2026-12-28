@@ -1,17 +1,20 @@
-name: Generate Snake Animation
+name: Generate Indigo Circuit Comet Snake
 
 on:
-  # Run automatically every 12 hours
+  # Refresh the contribution graphic twice a day.
   schedule:
     - cron: "0 */12 * * *"
 
-  # Allow manual trigger from Actions tab
+  # Allow a manual run from the Actions tab.
   workflow_dispatch:
 
-  # Run on pushes to main
+  # Regenerate after workflow, script, or README changes land on main.
   push:
     branches:
       - main
+
+permissions:
+  contents: write
 
 jobs:
   generate:
@@ -19,17 +22,25 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      # Generate the snake SVG
-      - name: Generate GitHub Contribution Snake
+      - name: Check out profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Generate indigo contribution snakes
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-indigo-circuit.svg?color_snake=%231e1b4b&color_dots=%23ebedf0,%23e0e7ff,%23c7d2fe,%23a5b4fc,%23818cf8
+            dist/github-contribution-grid-snake-indigo-circuit-dark.svg?color_snake=%23f5f3ff&color_dots=%23161b22,%23312e81,%233730a3,%234338ca,%234f46e5
 
-      # Push the generated SVG to the 'output' branch
-      - name: Push to output branch
+      - name: Add circuit traces and comet glow
+        run: |
+          python3 scripts/enhance_snake.py \
+            dist/github-contribution-grid-snake-indigo-circuit.svg \
+            dist/github-contribution-grid-snake-indigo-circuit-dark.svg
+
+      - name: Publish SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
