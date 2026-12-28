@@ -48,9 +48,16 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit changed stats cards
+        env:
+          STATS_COMMIT_NAME: ${{ vars.STATS_COMMIT_NAME }}
+          STATS_COMMIT_EMAIL: ${{ secrets.STATS_COMMIT_EMAIL }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$STATS_COMMIT_NAME" ] || [ -z "$STATS_COMMIT_EMAIL" ]; then
+            echo "::error::Set the STATS_COMMIT_NAME Actions variable and STATS_COMMIT_EMAIL Actions secret to your GitHub commit identity."
+            exit 1
+          fi
+          git config user.name "$STATS_COMMIT_NAME"
+          git config user.email "$STATS_COMMIT_EMAIL"
           git add -- \
             assets/stats-dark-indigo-compact.svg \
             assets/stats-light-indigo-compact.svg \
